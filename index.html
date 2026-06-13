@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Sustentável - Produzindo com responsabilidade, preservando o futuro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="accessibility-bar">
+            <button id="btn-font-decrease" aria-label="Diminuir fonte">A-</button>
+            <button id="btn-font-increase" aria-label="Aumentar fonte">A+</button>
+            <button id="btn-contrast" aria-label="Alternar alto contraste">Alto Contraste</button>
+        </div>
+        <nav class="nav-container">
+            <a href="#home" class="logo">Agro<span>Sustentável</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#praticas">Nossas Práticas</a></li>
+                <li><a href="#novidades">Novidades e Dicas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Agro Sustentável: Produzindo com responsabilidade, preservando o futuro.</h1>
+                <p>A união definitiva entre a alta produtividade do campo e a preservação ecológica para garantir o amanhã do planeta.</p>
+                <a href="#praticas" class="btn-primary">Conheça Nossas Práticas</a>
+            </div>
+            <div class="hero-image-container">
+                <div class="image-placeholder">
+                    <span>[Imagem: Tecnologia Limpa e Preservação no Campo]</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="grid-container">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Energia Limpa no Campo</h3>
+                    <p>Matriz energética baseada em fontes renováveis, como biomassa e energia solar fotovoltaica de última geração.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌳</div>
+                    <h3>Preservação Ambiental</h3>
+                    <p>Manutenção rigorosa de áreas de reserva legal e recuperação de matas ciliares integradas à lavoura.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍎</div>
+                    <h3>Alimentos Saudáveis</h3>
+                    <p>Cultivos biológicos e manejo integrado de pragas que resultam em produtos mais puros e nutritivos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="praticas" class="praticas-section">
+            <div class="section-header">
+                <h2>Como Unimos Produtividade e Respeito à Natureza</h2>
+                <p>O agronegócio moderno não escolhe entre o lucro e o planeta. Nós provamos que a eficiência econômica caminha lado a lado com a regeneração ambiental através de três pilares fundamentais.</p>
+            </div>
+            
+            <div id="accordion-container" class="accordion-container"></div>
+        </section>
+
+        <section id="novidades" class="novidades-section">
+            <div class="section-header">
+                <h2>Novidades e Tendências Verdes</h2>
+                <p>Acompanhe o conhecimento prático e as atualizações tecnológicas que estão moldando o futuro da agricultura ecológica global.</p>
+            </div>
+
+            <div class="carousel-wrapper">
+                <div id="carousel-container" class="carousel-container"></div>
+                <div class="carousel-controls">
+                    <button id="carousel-prev" aria-label="Slide anterior">❮</button>
+                    <button id="carousel-next" aria-label="Próximo slide">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contato-section">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Cultive Parcerias Sustentáveis Conosco</h2>
+                    <p>Está pronto para transformar a cadeia produtiva ou deseja esclarecer dúvidas sobre nossos processos certificados? Entre em contato diretamente com nossa equipe técnica.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-item">LinkedIn</a>
+                        <a href="#" class="social-item">Instagram</a>
+                        <a href="#" class="social-item">YouTube</a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="form-contato">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" required placeholder="Ex: João Silva">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail Corporativo</label>
+                            <input type="email" id="email" required placeholder="Ex: joao@empresa.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Sua Mensagem</label>
+                            <textarea id="mensagem" rows="4" required placeholder="Como podemos cooperar?"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Agro Sustentável. Todos os direitos reservados. Desenvolvimento de Alta Fidelidade.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
